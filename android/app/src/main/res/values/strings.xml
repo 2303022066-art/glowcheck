@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Rutinini tek dokunuşla onayla</string>
+    <string name="widget_list_description">Bugünün rutinleri, seri ve ilerleme</string>
+</resources>

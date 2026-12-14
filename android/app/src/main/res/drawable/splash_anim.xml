@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ açılış ikonu: logo (Lottie dosyasındaki çizimlerin aynısı) + etrafında dönen halka.
+     Koordinatlar Lottie ile aynı (512x512); Flutter splash aynı ölçülerle devam eder. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="288dp"
+            android:height="288dp"
+            android:viewportWidth="512"
+            android:viewportHeight="512">
+            <group
+                android:pivotX="256"
+                android:pivotY="256"
+                android:scaleX="0.7"
+                android:scaleY="0.7">
+                <path
+                    android:pathData="M308,134 C282,124 282,124 256,124 C183,124 124,183 124,256 C124,329 183,388 256,388 C329,388 380,360 380,316 C380,300 380,292 380,276"
+                    android:strokeColor="#E24E3A"
+                    android:strokeWidth="44"
+                    android:strokeLineCap="round"
+                    android:strokeLineJoin="round" />
+                <path
+                    android:pathData="M226,238 L274,290 L388,160"
+                    android:strokeColor="#48B858"
+                    android:strokeWidth="44"
+                    android:strokeLineCap="round"
+                    android:strokeLineJoin="round" />
+            </group>
+            <group
+                android:name="spinner"
+                android:pivotX="256"
+                android:pivotY="256">
+                <path
+                    android:pathData="M256,96 A160,160 0 1,1 96,256"
+                    android:strokeColor="#D6D6D6"
+                    android:strokeWidth="10"
+                    android:strokeLineCap="round" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="spinner">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="900"
+                android:interpolator="@android:anim/linear_interpolator"
+                android:propertyName="rotation"
+                android:repeatCount="infinite"
+                android:valueFrom="0"
+                android:valueTo="360" />
+        </aapt:attr>
+    </target>
+</animated-vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gw_ink">#0A0A0A</color>
+    <color name="gw_accent">#E5483A</color>
+    <color name="gw_green">#3FA24F</color>
+    <!-- Aydınlık tema (widget'lar sistem temasına uyar) -->
+    <color name="gw_surface">#F4F4F1</color>
+    <color name="gw_stroke">#D6D6D2</color>
+    <color name="gw_text">#1A1A1A</color>
+    <color name="gw_dim">#6A6A6A</color>
+    <color name="gw_check_off">#9A9A9A</color>
+    <color name="gw_button_text">#FFFFFF</color>
+</resources>
